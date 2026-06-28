@@ -1,0 +1,27 @@
+{
+  "name": "obees-backend",
+  "version": "1.0.0",
+  "description": "Ads serving and moderation backend for Obees Farms Mobile",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node src/index.js",
+    "reconcile-ads": "node src/jobs/reconcileAdSpend.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.8.0",
+    "@prisma/client": "^7.8.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "prisma": "^7.8.0"
+  },
+  "allowScripts": {
+    "prisma@7.8.0": true,
+    "@prisma/engines@7.8.0": true
+  }
+}

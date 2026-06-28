@@ -1,0 +1,74 @@
+/* ---------------------------------------------------------------------------
+   Design tokens — deliberately in-family with the Obees Farms mobile app's
+   palette (deep forest green, warm ivory) so this reads as the same
+   product's tooling, not an unrelated admin template. Pushed toward higher
+   density and less softness than the farmer-facing app: sharper corners,
+   a monospace face for anything identifier-like, tighter spacing — this
+   is a triage tool for repetitive scanning, not a calm consumer surface.
+--------------------------------------------------------------------------- */
+
+:root {
+  --ink: #1C2B22;
+  --ink-secondary: #4A5950;
+  --ink-tertiary: #8B978F;
+  --bg: #F6F4EC;
+  --surface: #FFFFFF;
+  --surface-sunk: #EFEBDD;
+  --border: #DDD8C8;
+
+  --brand: #1F6B4A;
+  --brand-tint: rgba(31, 107, 74, 0.08);
+
+  --severity-low: #5B8C6E;
+  --severity-mid: #C18C2E;
+  --severity-high: #B2452F;
+
+  --danger: #B2452F;
+  --danger-tint: rgba(178, 69, 47, 0.08);
+  --warning: #C18C2E;
+  --warning-tint: rgba(193, 140, 46, 0.1);
+
+  --font-ui: "Inter", -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", monospace;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.mono { font-family: var(--font-mono); font-size: 12.5px; color: var(--ink-secondary); }
+
+button {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+button:focus-visible,
+a:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
